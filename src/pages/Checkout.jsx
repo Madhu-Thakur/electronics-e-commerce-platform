@@ -10,7 +10,6 @@ export const Checkout = () => {
   const { user, profile, updateProfile } = useAuth();
   const navigate = useNavigate();
 
-  // Prefill profile details if they exist
   const [fullName, setFullName] = useState(profile.fullName || user?.name || '');
   const [phone, setPhone] = useState(profile.phone || '');
   const [address, setAddress] = useState(profile.address || '');
@@ -40,12 +39,10 @@ export const Checkout = () => {
 
     setLoading(true);
     try {
-      // 1. Save updated profile metadata to Appwrite if changed
       if (phone !== profile.phone || address !== profile.address || fullName !== profile.fullName) {
         await updateProfile({ phone, address, fullName });
       }
 
-      // 2. Prepare order items
       const items = cartItems.map((item) => ({
         productID: item.$id,
         productName: item.name,
@@ -54,7 +51,6 @@ export const Checkout = () => {
         imageID: item.imageID,
       }));
 
-      // 3. Create the order
       const orderDetails = {
         userID: user.$id,
         customerName: fullName,

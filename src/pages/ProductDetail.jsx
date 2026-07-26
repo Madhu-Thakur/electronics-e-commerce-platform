@@ -57,7 +57,6 @@ export const ProductDetail = () => {
     try {
       specs = JSON.parse(product.specifications);
     } catch (e) {
-      // Fallback if specifications is not a valid JSON string
       specs = { Description: product.specifications };
     }
   }

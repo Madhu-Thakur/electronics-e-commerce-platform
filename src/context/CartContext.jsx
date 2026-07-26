@@ -60,7 +60,7 @@ export const CartProvider = ({ children }) => {
     }
     if (uppercaseCode === 'FREESHIP') {
       setCouponCode(uppercaseCode);
-      setDiscount(50); // Flat Rs 50 off shipping
+      setDiscount(50); 
       return { success: true, message: 'Rs 50 Shipping Discount Applied!' };
     }
     return { success: false, message: 'Invalid Coupon Code' };

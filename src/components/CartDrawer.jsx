@@ -24,7 +24,6 @@ export const CartDrawer = ({ isOpen, onClose }) => {
   const handleCheckout = () => {
     onClose();
     if (!user) {
-      // Redirect to dashboard (which prompts login) and then to checkout
       navigate('/dashboard?redirect=checkout');
     } else {
       navigate('/checkout');

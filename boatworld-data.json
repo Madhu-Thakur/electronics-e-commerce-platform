@@ -1,0 +1,73 @@
+{
+  "categories": {
+    "cat_headphones": {
+      "title": "Headphones",
+      "imageID": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80"
+    },
+    "cat_watches": {
+      "title": "Smart Watches",
+      "imageID": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80"
+    },
+    "cat_earbuds": {
+      "title": "Wireless Earbuds",
+      "imageID": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&q=80"
+    },
+    "cat_speakers": {
+      "title": "Bluetooth Speakers",
+      "imageID": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&q=80"
+    }
+  },
+  "products": {
+    "prod_1": {
+      "name": "Rockerz 400",
+      "price": 1299,
+      "description": "Let's put an end to your worries about wires hanging and getting tangled with boAt Rockerz 400.",
+      "categoryID": "cat_headphones",
+      "imageID": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80",
+      "specifications": {
+        "Battery Life": "8 Hours",
+        "Bluetooth Version": "v5.0",
+        "Driver Size": "40mm",
+        "Warranty": "1 Year"
+      }
+    },
+    "prod_2": {
+      "name": "boAt Storm Watch",
+      "price": 1999,
+      "description": "Fitness smartwatch with activity tracking.",
+      "categoryID": "cat_watches",
+      "imageID": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80",
+      "specifications": {
+        "Screen Size": "1.3 Inches",
+        "Water Resistance": "5ATM",
+        "Battery Life": "10 Days"
+      }
+    },
+    "prod_3": {
+      "name": "Airdopes 131",
+      "price": 999,
+      "description": "Wireless earbuds with 13mm drivers.",
+      "categoryID": "cat_earbuds",
+      "imageID": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&q=80",
+      "specifications": {
+        "Driver Size": "13mm",
+        "Playback Time": "15 Hours",
+        "Water Resistance": "IPX4"
+      }
+    },
+    "prod_4": {
+      "name": "Stone 500 Speaker",
+      "price": 1600,
+      "description": "Portable Bluetooth speaker.",
+      "categoryID": "cat_speakers",
+      "imageID": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&q=80",
+      "specifications": {
+        "Output Power": "10W",
+        "Battery": "2000mAh",
+        "Bluetooth": "5.0"
+      }
+    }
+  },
+  "orders": {},
+  "users": {}
+}

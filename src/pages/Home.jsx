@@ -12,7 +12,6 @@ export const Home = ({ searchFilter = '' }) => {
   const [loading, setLoading] = useState(true);
   const [searchParams] = useSearchParams();
 
-  // Load Categories on mount
   useEffect(() => {
     const loadCategories = async () => {
       try {
@@ -25,7 +24,6 @@ export const Home = ({ searchFilter = '' }) => {
     loadCategories();
   }, []);
 
-  // Load Products when category, search, or sorting changes
   useEffect(() => {
     const loadProducts = async () => {
       setLoading(true);
@@ -33,7 +31,6 @@ export const Home = ({ searchFilter = '' }) => {
         const searchVal = searchFilter || searchParams.get('search') || '';
         const prodList = await firebaseService.products.list(searchVal, selectedCategory);
         
-        // Handle sorting in client side for simplicity and reliability
         let sorted = [...prodList];
         if (sortBy === 'price-low') {
           sorted.sort((a, b) => a.price - b.price);

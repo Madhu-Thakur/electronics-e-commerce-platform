@@ -28,7 +28,6 @@ export const Dashboard = () => {
     fetchOrders();
   }, [user]);
 
-  // Sync state if profile loads asynchronously
   useEffect(() => {
     if (profile) {
       setPhone(profile.phone || '');

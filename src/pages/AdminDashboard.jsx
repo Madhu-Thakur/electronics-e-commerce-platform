@@ -5,15 +5,13 @@ import { Package, FolderOpen, ListOrdered, Plus, Edit2, Trash2, Check, X, FileIm
 export const AdminDashboard = () => {
   const [activeTab, setActiveTab] = useState('products');
   
-  // Data States
   const [products, setProducts] = useState([]);
   const [categories, setCategories] = useState([]);
   const [orders, setOrders] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Form States
   const [showProductModal, setShowProductModal] = useState(false);
-  const [currentProduct, setCurrentProduct] = useState(null); // Null for create, object for edit
+  const [currentProduct, setCurrentProduct] = useState(null); 
   const [productName, setProductName] = useState('');
   const [productPrice, setProductPrice] = useState('');
   const [productDesc, setProductDesc] = useState('');
@@ -52,7 +50,6 @@ export const AdminDashboard = () => {
     }
   };
 
-  // --- PRODUCT CRUD HANDLING ---
   const openProductCreate = () => {
     setCurrentProduct(null);
     setProductName('');
@@ -124,7 +121,6 @@ export const AdminDashboard = () => {
     }
   };
 
-  // --- CATEGORY CRUD HANDLING ---
   const openCategoryCreate = () => {
     setCurrentCategory(null);
     setCategoryTitle('');
@@ -179,7 +175,6 @@ export const AdminDashboard = () => {
     }
   };
 
-  // --- ORDER STATUS UPDATES ---
   const startOrderStatusUpdate = (order) => {
     setOrderUpdatingId(order.$id);
     setNewOrderStatus(order.status);
@@ -195,7 +190,6 @@ export const AdminDashboard = () => {
     }
   };
 
-  // Calculations for KPIs
   const totalRevenue = orders.reduce((sum, o) => o.status.toLowerCase() === 'delivered' ? sum + o.totalPrice : sum, 0);
   const pendingOrders = orders.filter(o => o.status.toLowerCase() === 'pending').length;
 
